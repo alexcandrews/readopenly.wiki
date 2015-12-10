@@ -3,3 +3,4 @@
 - [ ] Implement a PDF in browser reader with:
        - [ ] markup (underlines, notes etc.)
 - [ ] Required fields in Resource Submission
+- [ ] Implement browse and sort of library database. (display all resources, filtered alphabetically, topics, etc)
