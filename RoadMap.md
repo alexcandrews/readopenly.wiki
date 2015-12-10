@@ -2,3 +2,4 @@
 - [ ] Add full-text search to the textbook database (possibly searching the actual textbook text, or just the textbook descriptions). 
 - [ ] Implement a PDF in browser reader with:
        - [ ] markup (underlines, notes etc.)
+- [ ] Required fields in Resource Submission
