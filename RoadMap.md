@@ -1,1 +1,1 @@
-- [ ] Implement web scraper to search opensource textbooks & add them to searchable database.
+- [x] Implement web scraper to search opensource textbooks & add them to searchable database.
