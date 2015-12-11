@@ -1,5 +1,6 @@
 Database Schema:
 
+```
 userSchema = new Schema({
     name: String,
     username: {type: String, index: true, unique: true},
@@ -17,3 +18,4 @@ libraryItemSchema
     users: {type: ObjectId, ref: 'users'},
     created: {type: Date, default: Date.now}
 
+```
