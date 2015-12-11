@@ -2,6 +2,7 @@
 - [ ] Add full-text search to the textbook database (possibly searching the actual textbook text, or just the textbook descriptions). This would make the site's usefulness a lot more because the easier users can search & find relevant material, the more useful to them it would be.
 - [ ] Implement a PDF in browser reader with:
        - [ ] markup (underlines, notes etc.)
-- [ ] Required fields in Resource Submission, making sure we get full information about each submission.
+- [ ] Make some of the fields in submitting a resource required, making sure we get full information about each submission.
 - [ ] Include a picture field that can display a cover for the book.
 - [ ] Implement browse and sort of library database. (display all resources, filtered alphabetically, topics, etc)
+- [ ] Create some functionality for users to up/down vote books. Allowing the most useful and relevant ones to be highlighted by the site in a "top rate" section, or something of the like.
