@@ -1,12 +1,12 @@
 Database Schema:
 
-- userSchema = new Schema({
+userSchema = new Schema({
     name: String,
     username: {type: String, index: true, unique: true},
     usertype: String,
     password_hash: String,
 
-- libraryItemSchema
+libraryItemSchema
     title: String,
     location: { type: String, index: true, unique: true },
     description: String,
