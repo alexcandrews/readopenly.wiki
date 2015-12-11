@@ -1,6 +1,7 @@
-- [ ] Implement web scraper to search opensource textbooks & add them to searchable database.
-- [ ] Add full-text search to the textbook database (possibly searching the actual textbook text, or just the textbook descriptions). 
+- [ ] Implement web scraper to search opensource textbooks & add them to searchable database. This would make the site's usefulness a lot more because the easier users can search & find relevant material, the more useful to them it would be. There are already many resources out there that are available to all but often we just don't know where to find them.
+- [ ] Add full-text search to the textbook database (possibly searching the actual textbook text, or just the textbook descriptions). This would make the site's usefulness a lot more because the easier users can search & find relevant material, the more useful to them it would be.
 - [ ] Implement a PDF in browser reader with:
        - [ ] markup (underlines, notes etc.)
-- [ ] Required fields in Resource Submission
+- [ ] Required fields in Resource Submission, making sure we get full information about each submission.
+- [ ] Include a picture field that can display a cover for the book.
 - [ ] Implement browse and sort of library database. (display all resources, filtered alphabetically, topics, etc)
