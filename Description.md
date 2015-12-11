@@ -8,13 +8,14 @@ After starting the project, we were pointed to <a href="http://open.umn.edu/open
 After trying to approach React like any other new language (trying to learn it on the fly), I quickly realized this would have a learning curve. And it sure did.
 
 But after some late nights with the docs, here are some of the features that I was able to implement:
--> Site Navigation.
 
--> Login & Registering of users.
+- Site Navigation.
 
--> Submitting Resources
+- Login & Registering of users.
 
--> Displaying to users a list of all resources.
+- Submitting Resources
 
--> Displaying to users a list of resources they have added to their "library".
+- Displaying to users a list of all resources.
+
+- Displaying to users a list of resources they have added to their "library".
 
