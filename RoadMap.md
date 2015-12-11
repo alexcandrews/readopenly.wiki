@@ -14,3 +14,4 @@ We would like to be able to spend more time on designing the site. There was suc
 - [ ] A better job aligning and centering our content.
 - [ ] Displaying the results from the search bar cleaner and in a way a user can clearly see it & add it to their library
 - [ ] Displaying all library items with more style. 
+- [ ] Display search results in style.
