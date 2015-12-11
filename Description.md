@@ -8,7 +8,7 @@ After trying to approach React like any other new language (trying to learn it o
 
 But after some late nights with the docs, here are some of the features that I was able to implement:
 
-- Site Navigation.
+- Site Navigation.![](/home/alex/Pictures/Screenshot from 2015-12-10 23:30:48.png)
     Implementing the navigation bar. It is stateful, displaying different options depending whether the user is logged in or not. This was the first feature I was able to get working and started getting me excited about react. 
 
 - Login & Registering of users.
